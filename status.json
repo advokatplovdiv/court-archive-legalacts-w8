@@ -1,0 +1,426 @@
+{
+ "repo": "advokatplovdiv/court-archive-legalacts-w8",
+ "updated": "2026-12-13 20:33 UTC",
+ "tasks": [
+  {
+   "court": "os_haskovo",
+   "label": "ОС Хасково",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "върви",
+   "at": "2020 вид 05 № 835",
+   "decisions": 197,
+   "other": 52
+  },
+  {
+   "court": "os_shumen",
+   "label": "ОС Шумен",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_smolyan",
+   "label": "ОС Смолян",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_varna",
+   "label": "АдмС Варна",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_ruse",
+   "label": "АдмС Русе",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_sliven",
+   "label": "АдмС Сливен",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_targovishte",
+   "label": "АдмС Търговище",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_pernik",
+   "label": "РС Перник",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_kazanlak",
+   "label": "РС Казанлък",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_lovech",
+   "label": "РС Ловеч",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_targovishte",
+   "label": "РС Търговище",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_samokov",
+   "label": "РС Самоков",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_smolyan",
+   "label": "РС Смолян",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_peshtera",
+   "label": "РС Пещера",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_byala",
+   "label": "РС Бяла",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_veliki_preslav",
+   "label": "РС Велики Преслав",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_knezha",
+   "label": "РС Кнежа",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_kavarna",
+   "label": "РС Каварна",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_gen_toshevo",
+   "label": "РС Ген. Тошево",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_breznik",
+   "label": "РС Брезник",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_ardino",
+   "label": "РС Ардино",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_haskovo",
+   "label": "ОС Хасково",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 197,
+   "other": 52
+  },
+  {
+   "court": "os_shumen",
+   "label": "ОС Шумен",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_smolyan",
+   "label": "ОС Смолян",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_varna",
+   "label": "АдмС Варна",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_ruse",
+   "label": "АдмС Русе",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_sliven",
+   "label": "АдмС Сливен",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_targovishte",
+   "label": "АдмС Търговище",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_pernik",
+   "label": "РС Перник",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_kazanlak",
+   "label": "РС Казанлък",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_lovech",
+   "label": "РС Ловеч",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_targovishte",
+   "label": "РС Търговище",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_samokov",
+   "label": "РС Самоков",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_smolyan",
+   "label": "РС Смолян",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_peshtera",
+   "label": "РС Пещера",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_byala",
+   "label": "РС Бяла",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_veliki_preslav",
+   "label": "РС Велики Преслав",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_knezha",
+   "label": "РС Кнежа",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_kavarna",
+   "label": "РС Каварна",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_gen_toshevo",
+   "label": "РС Ген. Тошево",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_breznik",
+   "label": "РС Брезник",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_ardino",
+   "label": "РС Ардино",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  }
+ ]
+}
