@@ -477,6 +477,66 @@ def probe_number(task, store, cy, kind, n, late=True):
     return total
 
 
+DISC_POINTS = list(range(1, 51, 2)) + list(range(51, 3001, 50)) + list(range(3251, 10002, 250))
+
+
+def discover(task, store, cy, kind):
+    """Откъде започват номерата (напр. ОС Ст. Загора: въззивните са от 1001). Проба само в годината на делото.
+    Връща номер, от който да почне последователното сваляне; 0 = няма дела от този вид; None = прекъснато."""
+    prev = 0
+    for n in DISC_POINTS:
+        f, failed, _ = probe_year(task, store, cy, cy, kind, n)
+        if failed:
+            return None
+        if f:
+            log(f"  {task['court']} {cy} вид {kind}: първи намерен № {n}")
+            return 1 if n <= 201 else prev + 1    # близо до началото - от № 1, иначе от последната празна проба
+        prev = n
+    log(f"  {task['court']} {cy} вид {kind}: няма дела до № 10000")
+    return 0
+
+
+def scan(task, store, cy, kind, allow_skip=True):
+    """Последователно сваляне на един вид дела за една година. True = готово, False = прекъснато."""
+    court = task["court"]
+    limit = task.get("miss", {}).get(kind, MISS_LIMIT)
+    mx = task.get("max", {}).get(str(cy), {}).get(kind)   # последен номер за годината (от ЕПЕП) - вместо MISS_LIMIT
+    start = task.get("start", {}).get(str(cy), {}).get(kind, 1)
+    if ST["n"] < start:
+        ST["n"] = start
+    if not mx and ST["n"] == start and ST["misses"] == 0 and not ST.get("disc"):
+        d = discover(task, store, cy, kind)
+        if d is None:
+            return False
+        if d == 0:
+            return True
+        ST["n"], ST["disc"] = max(start, d), 1
+        save_state()
+    while (ST["n"] <= mx) if mx else (ST["misses"] < limit):
+        if time_left() < 300 or STOP or END:
+            return False
+        n = ST["n"]
+        f = probe_number(task, store, cy, kind, n, late=(not mx or n > 0.75 * mx))
+        if f is None:
+            if STOP or END:
+                return False
+            continue
+        COUNT["numbers"] += 1
+        ST["misses"] = 0 if f else ST["misses"] + 1
+        ST["n"] = n + 1
+        if n % 100 == 0:
+            log(f"{court} {cy} вид {kind}: дело {n}, намерени досега {COUNT['found']}, заявки {REQS}")
+            save_state()
+    log(f"{court} {cy} вид {kind}: готово до дело {ST['n'] - 1 if mx else ST['n'] - 1 - limit}")
+    return True
+
+
+def zero_kind_years(task, store):
+    """Видове/години без нито един свален акт - за повторна проверка с търсене на началото на номерата."""
+    have = {(e.split(":")[4][:4], e.split(":")[4][4:6]) for e in store.done}
+    return [[y, k] for y in task["case_years"] for k in task["kinds"] if (str(y), k) not in have]
+
+
 def run_task(task):
     court = task["court"]
     store = STORES.setdefault(court, Store(court))
@@ -485,31 +545,25 @@ def run_task(task):
         cy = years[ST["year_i"]]
         while ST["kind_i"] < len(kinds):
             kind = kinds[ST["kind_i"]]
-            limit = task.get("miss", {}).get(kind, MISS_LIMIT)
-            mx = task.get("max", {}).get(str(cy), {}).get(kind)   # последен номер за годината (от ЕПЕП) - вместо MISS_LIMIT
-            start = task.get("start", {}).get(str(cy), {}).get(kind, 1)
-            if ST["n"] < start:
-                ST["n"] = start               # до тук е свалено в старото хранилище
-            while (ST["n"] <= mx) if mx else (ST["misses"] < limit):
-                if time_left() < 300 or STOP or END:
-                    return False
-                n = ST["n"]
-                f = probe_number(task, store, cy, kind, n, late=(not mx or n > 0.75 * mx))
-                if f is None:
-                    if STOP or END:
-                        return False
-                    continue                  # отказ - същото дело пак; след 10 поредни - пауза 2/10 мин
-                COUNT["numbers"] += 1
-                ST["misses"] = 0 if f else ST["misses"] + 1
-                ST["n"] = n + 1
-                if n % 100 == 0:
-                    log(f"{court} {cy} вид {kind}: дело {n}, намерени досега {COUNT['found']}, заявки {REQS}")
-                    save_state()
-            log(f"{court} {cy} вид {kind}: готово до дело {ST['n'] - 1 if mx else ST['n'] - 1 - limit}")
-            ST.update(kind_i=ST["kind_i"] + 1, n=1, misses=0)
+            if not scan(task, store, cy, kind):
+                return False
+            ST.update(kind_i=ST["kind_i"] + 1, n=1, misses=0, disc=0)
             save_state()
-        ST.update(year_i=ST["year_i"] + 1, kind_i=0, n=1, misses=0)
+        ST.update(year_i=ST["year_i"] + 1, kind_i=0, n=1, misses=0, disc=0)
         commit(f"legalacts: {court} дела от {cy} г. - готово {RUN_ID}")
+    # проверка накрая: видове/години без актове - още веднъж с търсене откъде започват номерата
+    if "vlist" not in ST:
+        ST.update(vlist=zero_kind_years(task, store), vi=0, n=1, misses=0, disc=0)
+        if ST["vlist"]:
+            log(f"{court}: повторна проверка на {ST['vlist']}")
+        save_state()
+    while ST["vi"] < len(ST["vlist"]):
+        y, k = ST["vlist"][ST["vi"]]
+        if not scan(task, store, y, k):
+            return False
+        ST.update(vi=ST["vi"] + 1, n=1, misses=0, disc=0)
+        save_state()
+    ST.pop("vlist", None); ST.pop("vi", None)
     return True
 
 
@@ -529,7 +583,7 @@ def main():
         log(f"Задача {ST['task'] + 1}/{len(PLAN)}: {task['court']}")
         if run_task(task):
             ST["done_tasks"].append(task["court"])
-            ST.update(task=ST["task"] + 1, year_i=0, kind_i=0, n=1, misses=0)
+            ST.update(task=ST["task"] + 1, year_i=0, kind_i=0, n=1, misses=0, disc=0)
             save_state()
         else:
             break
