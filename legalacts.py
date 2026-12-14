@@ -127,6 +127,7 @@ def get(url):
             time.sleep(PAUSE)
             if r.status_code == 200:
                 FAILS = 0
+                ST["blocked_runs"] = 0
                 return "ok", r
             if r.status_code in (301, 302, 303, 404):
                 FAILS = 0
@@ -183,7 +184,20 @@ def dispatch_next():
 
 
 def wait_server(url):
-    global FAILS, PAUSED_MIN, STOP
+    global FAILS, PAUSED_MIN, STOP, END, CYCLE
+    if os.environ.get("GITHUB_ACTIONS"):
+        CYCLE = 0                          # новата машина е с нов IP - цикълът почва отначало
+        # отказ = този IP е блокиран (~1400 заявки на IP). Не чакаме тук: записваме и пускаме нова машина.
+        # Ако и предишните 2 машини са били блокирани - новата първо чака 30 мин.
+        ST["blocked_runs"] = ST.get("blocked_runs", 0) + 1
+        if ST["blocked_runs"] >= 3:
+            ST["pause_until"] = time.time() + CYCLE_PAUSE
+            ST["blocked_runs"] = 0
+        log(f"ОТКАЗ: {FAILS} поредни отказа - нова машина" + (" след 30 мин" if ST.get("pause_until") else ""))
+        commit(f"ОТКАЗ - нова машина {RUN_ID}")
+        FAILS = 0
+        END = True
+        return
     log(f"ПАУЗА: {FAILS} поредни отказа на legalacts")
     send_alert("Архив legalacts: ПАУЗА - сайтът отказва",
                f"{FAILS} поредни отказа от legalacts.justice.bg.\nСкриптът чака 2 минути, после пробва на всеки 10 минути.")
@@ -485,9 +499,12 @@ def discover(task, store, cy, kind):
     Връща номер, от който да почне последователното сваляне; 0 = няма дела от този вид; None = прекъснато."""
     prev = 0
     for n in DISC_POINTS:
-        f, failed, _ = probe_year(task, store, cy, cy, kind, n)
-        if failed:
-            return None
+        while True:
+            f, failed, _ = probe_year(task, store, cy, cy, kind, n)
+            if not failed:
+                break
+            if STOP or END:
+                return None               # отказ/край - началото се търси пак в следващото пускане
         if f:
             log(f"  {task['court']} {cy} вид {kind}: първи намерен № {n}")
             return 1 if n <= 201 else prev + 1    # близо до началото - от № 1, иначе от последната празна проба
