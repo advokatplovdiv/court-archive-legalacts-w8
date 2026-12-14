@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2026-12-14 20:04 UTC",
+ "updated": "2026-12-14 20:34 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
    "label": "ОС Хасково",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2947,
    "other": 1305
@@ -17,10 +17,10 @@
    "label": "ОС Шумен",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 01 № 1",
+   "decisions": 175,
+   "other": 155
   },
   {
    "court": "os_smolyan",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 175,
+   "other": 155
   },
   {
    "court": "os_smolyan",
