@@ -2,14 +2,14 @@
  "task": 2,
  "year_i": 1,
  "kind_i": 1,
- "n": 80,
- "misses": 11,
+ "n": 196,
+ "misses": 112,
  "done_tasks": [
   "os_haskovo",
   "os_shumen"
  ],
- "pause_until": 0,
- "cycle_reqs": 1165,
+ "pause_until": 1797348245.4541328,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0
 }
