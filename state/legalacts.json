@@ -1,15 +1,15 @@
 {
  "task": 2,
- "year_i": 2,
- "kind_i": 2,
- "n": 76,
- "misses": 6,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_haskovo",
   "os_shumen"
  ],
  "pause_until": 0,
- "cycle_reqs": 906,
- "disc": 1,
+ "cycle_reqs": 1279,
+ "disc": 0,
  "blocked_runs": 0
 }
