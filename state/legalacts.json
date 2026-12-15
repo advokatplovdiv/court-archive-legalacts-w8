@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 4,
  "kind_i": 2,
- "n": 533,
- "misses": 7,
+ "n": 544,
+ "misses": 4,
  "done_tasks": [
   "os_haskovo"
  ],
- "pause_until": 1797323695.4461389,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 24,
  "disc": 1,
  "blocked_runs": 0
 }
