@@ -16,10 +16,6 @@
  "gapq": [
   [
    1,
-   2019
-  ],
-  [
-   1,
    2018
   ],
   [
@@ -99,6 +95,11 @@
   },
   "os_shumen": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
