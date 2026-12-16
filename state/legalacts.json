@@ -10,14 +10,10 @@
   "os_smolyan"
  ],
  "pause_until": 0,
- "cycle_reqs": 417,
+ "cycle_reqs": 530,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   2,
-   2016
-  ],
   [
    2,
    2015
@@ -113,6 +109,11 @@
     "probed": 44,
     "found_cases": 6,
     "acts": 6
+   },
+   "2016": {
+    "probed": 40,
+    "found_cases": 8,
+    "acts": 8
    }
   }
  }
