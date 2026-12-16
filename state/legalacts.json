@@ -9,8 +9,8 @@
   "os_shumen",
   "os_smolyan"
  ],
- "pause_until": 0,
- "cycle_reqs": 1082,
+ "pause_until": 1797426503.6926098,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
@@ -108,9 +108,9 @@
     "acts": 1
    },
    "2015": {
-    "probed": 592,
-    "found_cases": 2,
-    "acts": 2
+    "probed": 699,
+    "found_cases": 3,
+    "acts": 3
    }
   }
  },
@@ -3272,5 +3272,5 @@
    720
   ]
  ],
- "gi": 592
+ "gi": 699
 }
