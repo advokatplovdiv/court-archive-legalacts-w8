@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2026-12-16 06:50 UTC",
+ "updated": "2026-12-16 06:57 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
@@ -55,16 +55,6 @@
   {
    "court": "adms_sliven",
    "label": "АдмС Сливен",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "adms_targovishte",
-   "label": "АдмС Търговище",
    "phase": 1,
    "years": "2020-2015",
    "state": "чака",
@@ -185,26 +175,6 @@
   {
    "court": "rs_gen_toshevo",
    "label": "РС Ген. Тошево",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_breznik",
-   "label": "РС Брезник",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_ardino",
-   "label": "РС Ардино",
    "phase": 1,
    "years": "2020-2015",
    "state": "чака",
