@@ -1,8 +1,8 @@
 {
  "task": 4,
- "year_i": 5,
+ "year_i": 6,
  "kind_i": 0,
- "n": 403,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_haskovo",
@@ -11,10 +11,15 @@
   "adms_varna"
  ],
  "pause_until": 0,
- "cycle_reqs": 482,
- "disc": 1,
+ "cycle_reqs": 1003,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
