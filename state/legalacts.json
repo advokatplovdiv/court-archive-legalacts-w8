@@ -1,19 +1,24 @@
 {
  "task": 3,
- "year_i": 5,
- "kind_i": 1,
- "n": 3952,
- "misses": 31,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
   "os_smolyan"
  ],
  "pause_until": 0,
- "cycle_reqs": 0,
- "disc": 1,
+ "cycle_reqs": 238,
+ "disc": 0,
  "blocked_runs": 1,
- "gapq": [],
+ "gapq": [
+  [
+   3,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
