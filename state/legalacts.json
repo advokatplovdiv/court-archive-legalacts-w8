@@ -14,12 +14,7 @@
  "cycle_reqs": 520,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   4,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
@@ -152,6 +147,11 @@
   },
   "adms_sliven": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
