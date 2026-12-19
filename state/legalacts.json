@@ -1,9 +1,9 @@
 {
  "task": 5,
- "year_i": 0,
- "kind_i": 1,
- "n": 1698,
- "misses": 8,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
@@ -11,11 +11,16 @@
   "adms_varna",
   "adms_sliven"
  ],
- "pause_until": 1797712249.4037569,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 550,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
