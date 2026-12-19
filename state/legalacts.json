@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 5,
  "kind_i": 1,
- "n": 3426,
- "misses": 0,
+ "n": 3841,
+ "misses": 11,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
   "os_smolyan"
  ],
  "pause_until": 0,
- "cycle_reqs": 623,
+ "cycle_reqs": 1310,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
