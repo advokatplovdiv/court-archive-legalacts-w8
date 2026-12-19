@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2026-12-19 12:01 UTC",
+ "updated": "2026-12-19 12:23 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
@@ -47,7 +47,7 @@
    "label": "АдмС Сливен",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1604,
    "other": 843
@@ -57,9 +57,9 @@
    "label": "РС Перник",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 302",
+   "decisions": 65,
    "other": 0
   },
   {
@@ -249,7 +249,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 65,
    "other": 0
   },
   {
