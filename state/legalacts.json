@@ -1,9 +1,9 @@
 {
  "task": 5,
  "year_i": 1,
- "kind_i": 0,
- "n": 8260,
- "misses": 11,
+ "kind_i": 1,
+ "n": 3,
+ "misses": 1,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
@@ -11,8 +11,8 @@
   "adms_varna",
   "adms_sliven"
  ],
- "pause_until": 0,
- "cycle_reqs": 489,
+ "pause_until": 1797775412.5388155,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
