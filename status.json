@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2026-12-21 17:11 UTC",
+ "updated": "2026-12-21 17:43 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
@@ -58,8 +58,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2017 вид 01 № 2563",
-   "decisions": 6319,
+   "at": "2017 вид 01 № 2921",
+   "decisions": 6378,
    "other": 0
   },
   {
@@ -249,7 +249,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 6319,
+   "decisions": 6378,
    "other": 0
   },
   {
