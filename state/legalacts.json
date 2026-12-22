@@ -2,7 +2,7 @@
  "task": 5,
  "year_i": 3,
  "kind_i": 1,
- "n": 1631,
+ "n": 1813,
  "misses": 0,
  "done_tasks": [
   "os_haskovo",
@@ -11,8 +11,8 @@
   "adms_varna",
   "adms_sliven"
  ],
- "pause_until": 0,
- "cycle_reqs": 1040,
+ "pause_until": 1797937459.7208812,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
