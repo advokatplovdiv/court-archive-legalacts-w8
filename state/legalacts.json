@@ -2,7 +2,7 @@
  "task": 6,
  "year_i": 0,
  "kind_i": 0,
- "n": 922,
+ "n": 1384,
  "misses": 5,
  "done_tasks": [
   "os_haskovo",
@@ -13,7 +13,7 @@
   "rs_pernik"
  ],
  "pause_until": 0,
- "cycle_reqs": 463,
+ "cycle_reqs": 975,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
