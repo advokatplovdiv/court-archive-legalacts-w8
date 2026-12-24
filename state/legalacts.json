@@ -1,19 +1,20 @@
 {
- "task": 5,
- "year_i": 6,
+ "task": 6,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 435,
+ "misses": 4,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
   "os_smolyan",
   "adms_varna",
-  "adms_sliven"
+  "adms_sliven",
+  "rs_pernik"
  ],
  "pause_until": 0,
- "cycle_reqs": 745,
- "disc": 0,
+ "cycle_reqs": 1280,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
