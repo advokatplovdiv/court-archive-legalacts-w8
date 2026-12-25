@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2026-12-25 20:55 UTC",
+ "updated": "2026-12-25 21:41 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
@@ -68,28 +68,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2017 вид 02 № 1149",
-   "decisions": 2707,
-   "other": 0
-  },
-  {
-   "court": "rs_targovishte",
-   "label": "РС Търговище",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
-   "court": "rs_samokov",
-   "label": "РС Самоков",
-   "phase": 1,
-   "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "at": "2016 вид 01 № 1",
+   "decisions": 2741,
    "other": 0
   },
   {
@@ -189,7 +169,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 2707,
+   "decisions": 2741,
    "other": 0
   },
   {
