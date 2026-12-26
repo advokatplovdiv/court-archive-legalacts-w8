@@ -1,9 +1,9 @@
 {
  "task": 7,
- "year_i": 0,
- "kind_i": 1,
- "n": 340,
- "misses": 1,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
@@ -14,10 +14,15 @@
   "rs_lovech"
  ],
  "pause_until": 0,
- "cycle_reqs": 641,
- "disc": 1,
+ "cycle_reqs": 1168,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
