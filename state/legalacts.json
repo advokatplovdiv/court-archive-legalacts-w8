@@ -1,6 +1,6 @@
 {
  "task": 7,
- "year_i": 2,
+ "year_i": 3,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -13,11 +13,16 @@
   "rs_pernik",
   "rs_lovech"
  ],
- "pause_until": 1798313337.6155133,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 224,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2018
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
