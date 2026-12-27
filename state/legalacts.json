@@ -17,12 +17,7 @@
  "cycle_reqs": 448,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   7,
-   2018
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
