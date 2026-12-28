@@ -19,12 +19,7 @@
  "cycle_reqs": 922,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   9,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
@@ -317,6 +312,11 @@
   },
   "rs_byala": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
