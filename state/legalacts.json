@@ -1,8 +1,8 @@
 {
  "task": 8,
- "year_i": 4,
- "kind_i": 1,
- "n": 369,
+ "year_i": 5,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_haskovo",
@@ -14,11 +14,16 @@
   "rs_lovech",
   "rs_smolyan"
  ],
- "pause_until": 1798445838.9556272,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 309,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2016
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
