@@ -1,8 +1,8 @@
 {
  "task": 10,
  "year_i": 3,
- "kind_i": 0,
- "n": 722,
+ "kind_i": 1,
+ "n": 12,
  "misses": 0,
  "done_tasks": [
   "os_haskovo",
@@ -17,7 +17,7 @@
   "rs_byala"
  ],
  "pause_until": 0,
- "cycle_reqs": 495,
+ "cycle_reqs": 1249,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
