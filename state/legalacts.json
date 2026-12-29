@@ -2,7 +2,7 @@
  "task": 10,
  "year_i": 2,
  "kind_i": 1,
- "n": 297,
+ "n": 434,
  "misses": 0,
  "done_tasks": [
   "os_haskovo",
@@ -16,8 +16,8 @@
   "rs_peshtera",
   "rs_byala"
  ],
- "pause_until": 0,
- "cycle_reqs": 1101,
+ "pause_until": 1798570627.902256,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
