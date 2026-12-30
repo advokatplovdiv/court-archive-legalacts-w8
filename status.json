@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2026-12-30 05:52 UTC",
+ "updated": "2026-12-30 06:22 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
@@ -107,7 +107,7 @@
    "label": "РС Велики Преслав",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1158,
    "other": 0
@@ -117,9 +117,9 @@
    "label": "РС Кнежа",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 460",
+   "decisions": 41,
    "other": 0
   },
   {
@@ -239,7 +239,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 41,
    "other": 0
   },
   {
