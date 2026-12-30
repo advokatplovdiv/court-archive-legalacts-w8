@@ -21,12 +21,7 @@
  "cycle_reqs": 258,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   11,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
@@ -376,6 +371,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "rs_knezha": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
