@@ -20,12 +20,7 @@
  "cycle_reqs": 428,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   10,
-   2015
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
@@ -370,6 +365,11 @@
     "acts": 0
    },
    "2016": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2015": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
