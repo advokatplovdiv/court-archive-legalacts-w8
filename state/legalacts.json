@@ -1,7 +1,7 @@
 {
- "task": 12,
- "year_i": 6,
- "kind_i": 0,
+ "task": 13,
+ "year_i": 0,
+ "kind_i": 1,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -16,10 +16,11 @@
   "rs_peshtera",
   "rs_byala",
   "rs_veliki_preslav",
-  "rs_knezha"
+  "rs_knezha",
+  "rs_kavarna"
  ],
  "pause_until": 0,
- "cycle_reqs": 549,
+ "cycle_reqs": 1087,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
