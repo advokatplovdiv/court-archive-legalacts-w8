@@ -1,9 +1,9 @@
 {
  "task": 13,
- "year_i": 3,
- "kind_i": 1,
- "n": 488,
- "misses": 29,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
@@ -19,11 +19,16 @@
   "rs_knezha",
   "rs_kavarna"
  ],
- "pause_until": 1798759489.990432,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 242,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   13,
+   2017
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_haskovo": {
