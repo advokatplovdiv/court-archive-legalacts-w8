@@ -1,9 +1,9 @@
 {
- "task": 13,
- "year_i": 6,
+ "task": 14,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 245,
+ "misses": 39,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
@@ -17,11 +17,12 @@
   "rs_byala",
   "rs_veliki_preslav",
   "rs_knezha",
-  "rs_kavarna"
+  "rs_kavarna",
+  "rs_gen_toshevo"
  ],
  "pause_until": 0,
- "cycle_reqs": 767,
- "disc": 0,
+ "cycle_reqs": 1296,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -474,5 +475,6 @@
     "acts": 0
    }
   }
- }
+ },
+ "empty_run": 0
 }
