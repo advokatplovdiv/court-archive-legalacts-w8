@@ -2,8 +2,8 @@
  "task": 14,
  "year_i": 0,
  "kind_i": 0,
- "n": 4325,
- "misses": 1,
+ "n": 4644,
+ "misses": 90,
  "done_tasks": [
   "os_haskovo",
   "os_shumen",
@@ -21,7 +21,7 @@
   "rs_gen_toshevo"
  ],
  "pause_until": 0,
- "cycle_reqs": 411,
+ "cycle_reqs": 1098,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
