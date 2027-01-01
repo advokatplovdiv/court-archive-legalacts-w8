@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w8",
- "updated": "2027-01-01 02:07 UTC",
+ "updated": "2027-01-01 02:15 UTC",
  "tasks": [
   {
    "court": "os_haskovo",
@@ -9,6 +9,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2970,
    "other": 1309
   },
@@ -19,6 +20,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1787,
    "other": 1390
   },
@@ -29,6 +31,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1351,
    "other": 720
   },
@@ -39,6 +42,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 13414,
    "other": 5634
   },
@@ -49,6 +53,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1604,
    "other": 843
   },
@@ -59,6 +64,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 11240,
    "other": 0
   },
@@ -69,6 +75,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 4234,
    "other": 0
   },
@@ -79,6 +86,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 752,
    "other": 0
   },
@@ -89,6 +97,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2858,
    "other": 0
   },
@@ -99,6 +108,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1584,
    "other": 0
   },
@@ -109,6 +119,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1158,
    "other": 0
   },
@@ -119,6 +130,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1091,
    "other": 0
   },
@@ -129,6 +141,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1171,
    "other": 0
   },
@@ -138,7 +151,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 02 № 582",
+   "at": "2015 вид 01 № 1",
+   "from": "",
    "decisions": 728,
    "other": 0
   },
@@ -149,6 +163,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 11240,
    "other": 0
   },
@@ -159,6 +174,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -169,6 +185,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 4234,
    "other": 0
   },
@@ -179,6 +196,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -189,6 +207,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -199,6 +218,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 752,
    "other": 0
   },
@@ -209,6 +229,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 2858,
    "other": 0
   },
@@ -219,6 +240,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1584,
    "other": 0
   },
@@ -229,6 +251,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1158,
    "other": 0
   },
@@ -239,6 +262,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1091,
    "other": 0
   },
@@ -249,6 +273,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 1171,
    "other": 0
   },
@@ -259,6 +284,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 728,
    "other": 0
   },
@@ -269,6 +295,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -279,6 +306,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   }
